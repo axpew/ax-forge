@@ -15,7 +15,7 @@
 - **No shake:** removes camera shake from impacts, shots and abilities.
 - **Default skin:** put any game skin (or a skin mod) on a hero's default skin.
 - **Repair mods:** checks mods made for another game version and removes what would make them crash.
-- **NexusMods inside the app:** browse Marvel Rivals mods from NexusMods and install or update them with one click.
+- **NexusMods browser:** browse Marvel Rivals mods from NexusMods inside the app.
 - **After every patch:** one button rebuilds everything from the new game files.
 
 Your game files are **never modified**: everything is installed as separate mods.
@@ -60,7 +60,7 @@ If it helps you, following me is what helps me the most:
 - **Sin temblor:** quita el temblor de cámara de impactos, disparos y habilidades.
 - **Skin por defecto:** pon cualquier skin del juego (o un mod de skin) en la skin por defecto de un personaje.
 - **Reparar mods:** revisa mods de otra versión del juego y quita lo que los haría crashear.
-- **NexusMods dentro de la app:** explora los mods de Marvel Rivals de NexusMods e instálalos o actualízalos con un clic.
+- **Explorador de NexusMods:** explora los mods de Marvel Rivals de NexusMods dentro de la app.
 - **Tras cada parche:** un botón rehace todo con los archivos nuevos del juego.
 
 Tus archivos del juego **no se modifican**: todo se instala como mods aparte.
