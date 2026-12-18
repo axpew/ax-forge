@@ -15,6 +15,10 @@
 - **No shake:** removes camera shake from impacts, shots and abilities.
 - **Default skin:** put any game skin (or a skin mod) on a hero's default skin.
 - **Repair mods:** checks mods made for another game version and removes what would make them crash.
+- **Mods manager:** everything in your mods folder organised by type and hero; turn mods on and off and install them by dragging them in.
+- **Redirect & other skin:** send a recolor mod to another skin of the same character (even one with a different model), or make a skin look like another one. You always see the plan first, and it can be undone.
+- **Sounds:** build your own sound kit for the game (hits, kill streaks, healing, kill feed, announcer voice, each hero's ultimate voice and hero abilities) with a built-in library or your own files, and a trim editor that never touches the original. It includes the ready-made “Ax-aggerated” profile.
+- **Crash helper:** if the game closes with an error, it explains what happened in plain words and points to the mod to turn off.
 - **NexusMods browser:** browse Marvel Rivals mods from NexusMods inside the app with assisted installation.
 - **After every patch:** one button rebuilds everything from the new game files.
 
@@ -60,6 +64,10 @@ If it helps you, following me is what helps me the most:
 - **Sin temblor:** quita el temblor de cámara de impactos, disparos y habilidades.
 - **Skin por defecto:** pon cualquier skin del juego (o un mod de skin) en la skin por defecto de un personaje.
 - **Reparar mods:** revisa mods de otra versión del juego y quita lo que los haría crashear.
+- **Gestor de mods:** todo lo que tienes en tu carpeta de mods ordenado por tipo y personaje; enciéndelos y apágalos e instálalos arrastrándolos a la ventana.
+- **Redirigir y otra skin:** manda un mod de recolor a otra skin del mismo personaje (incluso con otro modelo) o haz que una skin se vea como otra. Siempre ves el plan antes y se puede deshacer.
+- **Sonidos:** arma tu propio kit de sonidos del juego (golpes, rachas, curación, kill feed, voz del anunciador, voz de la ulti de cada héroe y habilidades) con una biblioteca incluida o tus propios archivos, y un editor de recorte que no toca el original. Trae el perfil «Ax-agerado» ya hecho.
+- **Aviso de crash:** si el juego se cierra con un error, te explica qué pasó en palabras y te señala qué mod apagar.
 - **Explorador de NexusMods:** explora los mods de Marvel Rivals de NexusMods dentro de la app con instalación asistida.
 - **Tras cada parche:** un botón rehace todo con los archivos nuevos del juego.
 
